@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{name}}</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-black text-center">
+  <h1 class="text-white text-xl py-4">{{name}}</h1>
+  {% for p in pages %}
+    <img src="/page/{{name[:-4]}}/{{p}}" class="mx-auto mb-4 max-w-3xl w-full">
+  {% endfor %}
+</body>
+</html>
